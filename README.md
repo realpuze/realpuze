@@ -1,16 +1,19 @@
-## Hi there 👋
+![PuzeGitHub](https://img.shields.io/badge/Puze%20GitHub-red)
 
-<!--
-**realpuze/realpuze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Puze.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-black?logo=python)
+![HTML](https://img.shields.io/badge/HTML-black?logo=html5)
+![CSS](https://img.shields.io/badge/CSS-black?logo=css)
+![The basics of JS](https://img.shields.io/badge/The%20basics%20of%20JS-black?logo=javascript)
+
+### Statistics
+
+![GitHub Languages](https://github-readme-stats-one-ruddy-99.vercel.app/api/top-langs/?username=realpuze\&exclude_repo=puze\&show_icons=true\&theme=dark)
+![GitHub Stats](https://github-readme-stats-one-ruddy-99.vercel.app/api?username=realpuze\&show_icons=true\&hide=issues,prs\&theme=dark)
+
+[Discord Server](https://vybolabs.com/discord) - [Email](mailto:hey@puze.eu) - [YouTube](https://youtube.com/@Puze) - [Website](https://puze.dev)
